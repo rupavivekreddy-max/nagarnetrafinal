@@ -32,7 +32,7 @@
     "eslint-config-next": "16.2.10"
   },
   "description": "NagarNetra – crowdsourced civic issue reporting & resolution (Next.js + SQLite)",
-  "engines": {
-    "node": ">=20.9.0"
+    "engines": {
+    "node": "22.x"
   }
 }
